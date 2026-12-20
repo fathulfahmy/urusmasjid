@@ -1,0 +1,15 @@
+{
+    "Clock": "Jam",
+    "Fajr": "Subuh",
+    "Dhuhr": "Zohor",
+    "Asr": "Asar",
+    "Maghrib": "Magrib",
+    "Isha": "Isya",
+    "hour": "jam",
+    "minute": "minit",
+    "second": "saat",
+    "h": "j",
+    "m": "m",
+    "s": "s",
+    "Pray": "Solat"
+}
